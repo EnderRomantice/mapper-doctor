@@ -1,0 +1,53 @@
+{
+  "name": "mapper-doctor",
+  "version": "0.1.0",
+  "description": "Audit TypeScript 7.1 content mappers, migrate Vue projects and compare CSS module types with Vite exports.",
+  "type": "module",
+  "bin": {
+    "mapper-doctor": "bin/mapper-doctor.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EnderRomantice/mapper-doctor.git"
+  },
+  "homepage": "https://github.com/EnderRomantice/mapper-doctor#readme",
+  "bugs": "https://github.com/EnderRomantice/mapper-doctor/issues",
+  "keywords": [
+    "typescript",
+    "content-mapper",
+    "vue-tsc",
+    "vue",
+    "css-modules",
+    "vite",
+    "migration",
+    "tsconfig",
+    "cli"
+  ],
+  "author": "EnderRomantice",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.29.21",
+    "jsonc-parser": "^3.3.1",
+    "semver": "^7.8.6"
+  },
+  "devDependencies": {
+    "@vue/content-mapper": "4.0.0-alpha.16",
+    "css-modules-content-mapper": "1.0.1",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vue": "3.5.48"
+  }
+}

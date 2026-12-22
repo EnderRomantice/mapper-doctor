@@ -1,0 +1,4 @@
+node_modules/
+.mapper-doctor/
+*.tgz
+.DS_Store
