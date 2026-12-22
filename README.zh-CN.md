@@ -1,5 +1,7 @@
 # Mapper Doctor
 
+[![npm version](https://img.shields.io/npm/v/mapper-doctor)](https://www.npmjs.com/package/mapper-doctor)
+
 [English](README.md) · [两组实验与 23 个开源仓库的配置样本](docs/field-notes.md)
 
 在升级 TypeScript 7.1 前检查旧工具和配置，预览 Vue 迁移，并验证 CSS Modules 的类型与 Vite 实际导出是否一致。需要 Node.js 22.13 或更高版本。
@@ -9,13 +11,13 @@
 在项目根目录执行。扫描无需安装目标项目依赖，也不会运行项目代码。缺少依赖时，外部 tsconfig 可能无法解析。
 
 ```sh
-npx --yes --package=https://github.com/EnderRomantice/mapper-doctor/releases/download/v0.1.0/mapper-doctor-0.1.0.tgz mapper-doctor scan
+npx mapper-doctor scan
 ```
 
 常用命令如下。
 
 ```sh
-npm install -D https://github.com/EnderRomantice/mapper-doctor/releases/download/v0.1.0/mapper-doctor-0.1.0.tgz
+npm install -D mapper-doctor
 npx mapper-doctor scan --json --strict
 npx mapper-doctor migrate -p tsconfig.app.json
 ```

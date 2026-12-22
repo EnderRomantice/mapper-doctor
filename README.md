@@ -1,5 +1,7 @@
 # Mapper Doctor
 
+[![npm version](https://img.shields.io/npm/v/mapper-doctor)](https://www.npmjs.com/package/mapper-doctor)
+
 [![CI](https://github.com/EnderRomantice/mapper-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/EnderRomantice/mapper-doctor/actions/workflows/ci.yml) · [简体中文](README.zh-CN.md) · [Experiments and 23 repository snapshots](docs/field-notes.md)
 
 Audit TypeScript 7.1 content mapper setups, preview a Vue migration, and test CSS Module keys against Vite.
@@ -21,13 +23,13 @@ Check failed.
 Requires Node.js 22.13 or newer. Run this from a project or monorepo root.
 
 ```sh
-npx --yes --package=https://github.com/EnderRomantice/mapper-doctor/releases/download/v0.1.0/mapper-doctor-0.1.0.tgz mapper-doctor scan
+npx mapper-doctor scan
 ```
 
-For repeated use, install the [release tarball](https://github.com/EnderRomantice/mapper-doctor/releases/latest) locally.
+For repeated use, add [mapper-doctor](https://www.npmjs.com/package/mapper-doctor) to your dev dependencies.
 
 ```sh
-npm install -D https://github.com/EnderRomantice/mapper-doctor/releases/download/v0.1.0/mapper-doctor-0.1.0.tgz
+npm install -D mapper-doctor
 npx mapper-doctor scan --strict --json
 ```
 
